@@ -9,11 +9,11 @@ const { Pool } = require('pg');
 
 // Database configuration object
 const dbConfig = {
-    user: process.env.DB_USER || 'postgres',
-    password: process.env.DB_PASSWORD || '1qaz!QAZ',
-    host: process.env.DB_HOST || 'localhost',
+    user: process.env.DB_USER || 'todolist_db_3vxc_user',
+    password: process.env.DB_PASSWORD || 'cBvs7662XOFMdFy9Gx2k5BucaTTkhkNK',
+    host: process.env.DB_HOST || 'dpg-d5kvq30gjchc73bqugb0-a',
     port: process.env.DB_PORT || 5432,
-    database: process.env.DB_NAME || 'todolist_db'
+    database: process.env.DB_NAME || 'todolist_db_3vxc'
 };
 
 // Create PostgreSQL connection pool
